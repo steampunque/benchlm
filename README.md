@@ -16,10 +16,13 @@ including category and discipline summaries.  The model list is actively updated
 with latest models releases.  Older obsoleted model results are not kept.
 
 The primary model families being tracked as of 6/2/25 are:
-Meta (Llama), Mistral, Google (Gemma), Qwen (Qwen2.5, Qwen2.5 coder, Qwen3, QwQ)
+Qwen, Google (Gemma), GLM (older THUDM and newer zai-org)
 
-Secondary model being tracked as of 6/2/25 are:
-Microsoft (Phi), Deepseek (Qwen R1 distills), GLM family, ultravox family.
+Secondary model being tracked as of 12/10/26 are:
+inclusionAI bailingmoe, thinkingmachines Inkling, OpenAI (gpt-oss), Meta (Llama), Mistral, Microsoft (Phi), Deepseek (Qwen2.5 and Llama 3.1/3.3 R1 distills), ultravox audio family.
+
+Miscellaneous models being tracked:
+various MT models (MADLAD, HY-MT, plamo, etc.),
 
 Models being tracked are selected based on general high popularity, high
 performance or other innovation, with non-restrictive open source license terms.
